@@ -1,9 +1,13 @@
-import React from 'react'
+// components/features.tsx
 
-const page = () => {
+import Feature from "@/components/Feature";
+import Terminal from "@/components/Terminal";
+
+export default function Features() {
   return (
-    <div>page</div>
-  )
+    <div>
+      <Feature />
+      <Terminal />
+    </div>
+  );
 }
-
-export default page

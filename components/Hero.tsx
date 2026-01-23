@@ -49,7 +49,7 @@ const Hero = () => {
           >
             <div
               className="btn-primary px-8 py-4 rounded-xl font-semibold text-base flex items-center gap-3 cursor-pointer bg-red-600 hover:bg-red-500"
-              onClick={() => copyToClipboard("npx create-backend-setup")}
+              onClick={() => copyToClipboard("npx create-backend-setup@latest")}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"

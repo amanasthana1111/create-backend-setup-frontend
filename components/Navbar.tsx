@@ -62,9 +62,9 @@ const Navbar = () => {
           </svg>
         </a>
 
-        <button className="px-4 py-2 rounded-lg bg-red-600 hover:bg-red-700 transition font-medium">
+        <Link href={"https://www.npmjs.com/package/create-backend-setup"} className="px-4 py-2 rounded-lg bg-red-600 hover:bg-red-700 transition font-medium">
           Get Started
-        </button>
+        </Link>
       </div>
     </nav>
   );
